@@ -1,2 +1,0 @@
-SceneInfo = {}
-return SceneInfo

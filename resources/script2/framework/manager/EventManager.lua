@@ -1,0 +1,11 @@
+-- file: @C:/Users/XINDONG/Desktop/Project/RO_Win_Build_NOEN/Release/Develop/Assets/Resources/Script/FrameWork/Manager/EventManager.txt
+
+autoImport("EventDispatcher")
+EventManager = class("EventManager", EventDispatcher)
+
+function EventManager.Me()
+    if EventManager.me == nil then
+        EventManager.me = EventManager.new()
+    end
+    return EventManager.me
+end
